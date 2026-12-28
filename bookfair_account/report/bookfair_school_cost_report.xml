@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="bookfair_school_cost_report_view_pivot" model="ir.ui.view">
+        <field name="name">bookfair.school.cost.report.pivot</field>
+        <field name="model">bookfair.school.cost.report</field>
+        <field name="arch" type="xml">
+            <pivot string="Average Cost by School" disable_linking="1" sample="1">
+                <field name="product_id" type="row" />
+                <field name="school_id" type="col" />
+                <field name="purchase_qty" type="measure" />
+                <field name="purchase_avg_cost" type="measure" />
+                <field name="sale_avg_price" type="measure" />
+                <field name="margin_percent" type="measure" />
+            </pivot>
+        </field>
+    </record>
+
+    <record id="bookfair_school_cost_report_view_graph" model="ir.ui.view">
+        <field name="name">bookfair.school.cost.report.graph</field>
+        <field name="model">bookfair.school.cost.report</field>
+        <field name="arch" type="xml">
+            <graph string="Average Cost by School" type="bar" sample="1">
+                <field name="school_id" />
+                <field name="purchase_avg_cost" type="measure" />
+            </graph>
+        </field>
+    </record>
+
+    <record id="bookfair_school_cost_report_view_tree" model="ir.ui.view">
+        <field name="name">bookfair.school.cost.report.tree</field>
+        <field name="model">bookfair.school.cost.report</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="date" />
+                <field name="move_id" />
+                <field name="kind" />
+                <field name="partner_id" />
+                <field name="product_id" />
+                <field name="categ_id" optional="hide" />
+                <field name="school_id" />
+                <field name="school_group_id" optional="hide" />
+                <field name="distribution" optional="hide" />
+                <field name="purchase_qty" sum="Total" />
+                <field name="purchase_value" sum="Total" />
+                <field name="purchase_avg_cost" />
+                <field name="sale_qty" sum="Total" />
+                <field name="sale_value" sum="Total" />
+                <field name="sale_avg_price" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="currency_id" invisible="1" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="bookfair_school_cost_report_view_search" model="ir.ui.view">
+        <field name="name">bookfair.school.cost.report.search</field>
+        <field name="model">bookfair.school.cost.report</field>
+        <field name="arch" type="xml">
+            <search string="Average Cost by School">
+                <field name="product_id" />
+                <field name="school_id" />
+                <field name="school_group_id" />
+                <field name="partner_id" />
+                <field name="categ_id" />
+                <filter
+                    name="schools"
+                    string="Schools"
+                    domain="[('is_school_group', '=', True)]"
+                />
+                <separator />
+                <filter
+                    name="purchases"
+                    string="Purchases"
+                    domain="[('kind', '=', 'purchase')]"
+                />
+                <filter name="sales" string="Sales" domain="[('kind', '=', 'sale')]" />
+                <separator />
+                <filter name="date" string="Date" date="date" />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="group_by_school"
+                        string="School"
+                        context="{'group_by': 'school_id'}"
+                    />
+                    <filter
+                        name="group_by_school_group"
+                        string="School Group"
+                        context="{'group_by': 'school_group_id'}"
+                    />
+                    <filter
+                        name="group_by_product"
+                        string="Product"
+                        context="{'group_by': 'product_id'}"
+                    />
+                    <filter
+                        name="group_by_categ"
+                        string="Product Category"
+                        context="{'group_by': 'categ_id'}"
+                    />
+                    <filter
+                        name="group_by_partner"
+                        string="Partner"
+                        context="{'group_by': 'partner_id'}"
+                    />
+                    <filter
+                        name="group_by_date"
+                        string="Date"
+                        context="{'group_by': 'date:month'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="bookfair_school_cost_report_action" model="ir.actions.act_window">
+        <field name="name">Average Cost by School</field>
+        <field name="res_model">bookfair.school.cost.report</field>
+        <field name="view_mode">pivot,graph,tree</field>
+        <field name="search_view_id" ref="bookfair_school_cost_report_view_search" />
+        <field name="context">{'search_default_schools': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No posted invoice by school yet</p>
+            <p>
+                The average cost comes from the posted vendor bills and the
+                average sale price from the posted customer invoices, split by
+                the analytic distribution of each line between the schools.
+            </p>
+        </field>
+    </record>
+
+    <menuitem
+        id="bookfair_school_cost_report_menu_stock"
+        name="Average Cost by School"
+        parent="stock.menu_warehouse_report"
+        action="bookfair_school_cost_report_action"
+        sequence="160"
+    />
+
+    <menuitem
+        id="bookfair_school_cost_report_menu_account"
+        name="Average Cost by School"
+        parent="account.account_reports_management_menu"
+        action="bookfair_school_cost_report_action"
+        sequence="60"
+    />
+</odoo>
