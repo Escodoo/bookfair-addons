@@ -5,6 +5,7 @@
     "name": "Bookfair TMS",
     "summary": "Freight mirror on the carrier quotation request",
     "version": "16.0.1.0.0",
+    "development_status": "Alpha",
     "license": "AGPL-3",
     "author": "Escodoo",
     "maintainers": ["WesleyOliveira98"],

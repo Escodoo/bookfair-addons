@@ -10,9 +10,9 @@ Bookfair TMS
    !! source digest: sha256:7549b093ce943efcfabf74c6bdcfd19fa6d752f5e099f49ef239c6d5a3cfb50c
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
+.. |badge1| image:: https://img.shields.io/badge/maturity-Alpha-red.png
     :target: https://odoo-community.org/page/development-status
-    :alt: Beta
+    :alt: Alpha
 .. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
     :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
     :alt: License: AGPL-3
@@ -31,6 +31,11 @@ order, the invoices (NF-e number), the invoiced amount, the weight and
 the number of packages. The PDF goes attached to the e-mail sent to the
 carrier, with the freight price of the table in the order lines, so the
 carrier issues the CT-e with the right load.
+
+.. IMPORTANT::
+   This is an alpha version, the data model and design can change at any time without warning.
+   Only for development or testing purpose, do not use in production.
+   `More details on development status <https://odoo-community.org/page/development-status>`_
 
 **Table of contents**
 
