@@ -5,6 +5,7 @@
     "name": "Bookfair Fiscal",
     "summary": "Match the publisher NF-e by ISBN and the CT-e with the freight purchase",
     "version": "16.0.1.0.0",
+    "development_status": "Alpha",
     "license": "AGPL-3",
     "author": "Escodoo",
     "maintainers": ["WesleyOliveira98"],

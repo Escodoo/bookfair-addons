@@ -10,9 +10,9 @@ Bookfair Fiscal
    !! source digest: sha256:8c03648d03325c24c82ac625b7af71afa409982a9e7c4b2ec5518df6b6c1615b
    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
-.. |badge1| image:: https://img.shields.io/badge/maturity-Beta-yellow.png
+.. |badge1| image:: https://img.shields.io/badge/maturity-Alpha-red.png
     :target: https://odoo-community.org/page/development-status
-    :alt: Beta
+    :alt: Alpha
 .. |badge2| image:: https://img.shields.io/badge/license-AGPL--3-blue.png
     :target: http://www.gnu.org/licenses/agpl-3.0-standalone.html
     :alt: License: AGPL-3
@@ -35,6 +35,11 @@ order → TMS order → shipment → purchase. The CT-e gets the purchase, the
 quoted amount and the difference. When the CT-e amount differs from the
 quotation, a message and a to-do activity for the buyer are created on
 the CT-e, so the freight is checked before the bill is paid.
+
+.. IMPORTANT::
+   This is an alpha version, the data model and design can change at any time without warning.
+   Only for development or testing purpose, do not use in production.
+   `More details on development status <https://odoo-community.org/page/development-status>`_
 
 **Table of contents**
 

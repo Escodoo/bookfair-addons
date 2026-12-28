@@ -4,3 +4,5 @@ odoo-addon-tms_shipment @ git+https://github.com/Escodoo/stock-logistics-transpo
 odoo-addon-tms_shipment_purchase @ git+https://github.com/Escodoo/stock-logistics-transport@refs/pull/10/head#subdirectory=setup/tms_shipment_purchase
 odoo-addon-bookfair_stock @ git+https://github.com/Escodoo/bookfair-addons@refs/pull/1/head#subdirectory=setup/bookfair_stock
 odoo-addon-bookfair_tms @ git+https://github.com/Escodoo/bookfair-addons@refs/pull/4/head#subdirectory=setup/bookfair_tms
+brazil-fiscal-client
+pyopenssl==22.1.0
