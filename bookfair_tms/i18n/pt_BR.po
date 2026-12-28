@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 15:28+0000\n"
+"PO-Revision-Date: 2026-12-12 15:28+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "<strong class=\"ms-3\">Destination:</strong>"
+msgstr "<strong class=\"ms-3\">Destino:</strong>"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "<strong class=\"ms-3\">Pickup:</strong>"
+msgstr "<strong class=\"ms-3\">Coleta:</strong>"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "<strong>Origin:</strong>"
+msgstr "<strong>Origem:</strong>"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "<strong>Total</strong>"
+msgstr "<strong>Total</strong>"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Freight Mirror -"
+msgstr "Espelho de Frete -"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Invoice amount"
+msgstr "Valor das NFs"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Invoices"
+msgstr "Notas Fiscais"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Order"
+msgstr "Pedido"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Packages"
+msgstr "Volumes"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Recipient"
+msgstr "Destinatário"
+
+#. module: bookfair_tms
+#: model:ir.model,name:bookfair_tms.model_tms_shipment
+msgid "TMS Shipment"
+msgstr "Remessa TMS"
+
+#. module: bookfair_tms
+#: model_terms:ir.ui.view,arch_db:bookfair_tms.freight_mirror
+msgid "Weight (kg)"
+msgstr "Peso (kg)"
