@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <!-- The freight mirror goes in the quotation request and in the purchase
+         order sent to the carrier, so it issues the CT-e with the right load. -->
+    <template id="freight_mirror">
+        <t t-set="shipment" t-value="o.tms_shipment_id" />
+        <div t-if="shipment" class="mt-4" style="page-break-inside: avoid;">
+            <h5>Freight Mirror - <span t-field="shipment.name" /></h5>
+            <p>
+                <strong>Origin:</strong>
+                <span t-field="shipment.origin_id" />
+                <strong class="ms-3">Destination:</strong>
+                <span t-field="shipment.destination_id" />
+                <t t-if="shipment.scheduled_date_start">
+                    <strong class="ms-3">Pickup:</strong>
+                    <span t-field="shipment.scheduled_date_start" />
+                </t>
+            </p>
+            <t t-set="mirror" t-value="shipment._bookfair_freight_mirror()" />
+            <table class="table table-sm">
+                <thead>
+                    <tr>
+                        <th>Recipient</th>
+                        <th>Order</th>
+                        <th>Invoices</th>
+                        <th class="text-end">Invoice amount</th>
+                        <th class="text-end">Weight (kg)</th>
+                        <th class="text-end">Packages</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr t-foreach="mirror" t-as="line">
+                        <td>
+                            <span t-out="line['partner'].display_name" />
+                            <br />
+                            <small t-out="line['partner'].city or ''" />
+                        </td>
+                        <td><span
+                                t-out="line['sale'].name or line['order'].name"
+                            /></td>
+                        <td><span t-out="line['invoices']" /></td>
+                        <td class="text-end">
+                            <span
+                                t-out="line['invoice_amount']"
+                                t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"
+                            />
+                        </td>
+                        <td class="text-end">
+                            <span t-out="'%.2f' % line['weight']" />
+                        </td>
+                        <td class="text-end">
+                            <span t-out="line['packages'] or ''" />
+                        </td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3"><strong>Total</strong></td>
+                        <td class="text-end">
+                            <strong
+                                t-out="sum(line['invoice_amount'] for line in mirror)"
+                                t-options="{'widget': 'monetary', 'display_currency': o.currency_id}"
+                            />
+                        </td>
+                        <td class="text-end">
+                            <strong
+                                t-out="'%.2f' % sum(line['weight'] for line in mirror)"
+                            />
+                        </td>
+                        <td class="text-end">
+                            <strong
+                                t-out="sum(line['packages'] for line in mirror) or ''"
+                            />
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </template>
+
+    <template
+        id="report_purchasequotation_document"
+        inherit_id="purchase.report_purchasequotation_document"
+    >
+        <xpath expr="//p[@t-field='o.notes']" position="before">
+            <t t-call="bookfair_tms.freight_mirror" />
+        </xpath>
+    </template>
+
+    <template
+        id="report_purchaseorder_document"
+        inherit_id="purchase.report_purchaseorder_document"
+    >
+        <xpath expr="//p[@t-field='o.notes']" position="before">
+            <t t-call="bookfair_tms.freight_mirror" />
+        </xpath>
+    </template>
+</odoo>
