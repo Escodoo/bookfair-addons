@@ -1,0 +1,111 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 16:13+0000\n"
+"PO-Revision-Date: 2026-12-12 16:13+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: bookfair_fiscal
+#. odoo-python
+#: code:addons/bookfair_fiscal/models/fiscal_document.py:0
+#, python-format
+msgid "CT-e %s imported for this freight."
+msgstr "CT-e %s importado para este frete."
+
+#. module: bookfair_fiscal
+#: model:ir.model.fields,help:bookfair_fiscal.field_account_bank_statement_line__bookfair_freight_difference
+#: model:ir.model.fields,help:bookfair_fiscal.field_account_move__bookfair_freight_difference
+#: model:ir.model.fields,help:bookfair_fiscal.field_account_payment__bookfair_freight_difference
+#: model:ir.model.fields,help:bookfair_fiscal.field_l10n_br_fiscal_document__bookfair_freight_difference
+msgid "CT-e amount minus the quoted amount of the freight purchase."
+msgstr "Valor do CT-e menos o valor cotado na compra do frete."
+
+#. module: bookfair_fiscal
+#. odoo-python
+#: code:addons/bookfair_fiscal/models/fiscal_document.py:0
+#, python-format
+msgid "CT-e matches the quotation of the freight purchase %s."
+msgstr "O CT-e confere com a cotação da compra do frete %s."
+
+#. module: bookfair_fiscal
+#. odoo-python
+#: code:addons/bookfair_fiscal/models/fiscal_document.py:0
+#, python-format
+msgid "Check freight difference"
+msgstr "Conferir diferença de frete"
+
+#. module: bookfair_fiscal
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_bank_statement_line__bookfair_freight_difference
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_move__bookfair_freight_difference
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_payment__bookfair_freight_difference
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_l10n_br_fiscal_document__bookfair_freight_difference
+msgid "Freight Difference"
+msgstr "Diferença de Frete"
+
+#. module: bookfair_fiscal
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_bank_statement_line__bookfair_freight_purchase_id
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_move__bookfair_freight_purchase_id
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_payment__bookfair_freight_purchase_id
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_l10n_br_fiscal_document__bookfair_freight_purchase_id
+#: model_terms:ir.ui.view,arch_db:bookfair_fiscal.document_form
+msgid "Freight Purchase"
+msgstr "Compra do Frete"
+
+#. module: bookfair_fiscal
+#. odoo-python
+#: code:addons/bookfair_fiscal/models/fiscal_document.py:0
+#, python-format
+msgid ""
+"Freight amount differs from the quotation: CT-e %(cte)s, purchase "
+"%(purchase)s quoted %(quoted)s, difference %(diff)s."
+msgstr ""
+"O valor do frete diverge da cotação: CT-e %(cte)s, compra %(purchase)s "
+"cotada em %(quoted)s, diferença de %(diff)s."
+
+#. module: bookfair_fiscal
+#. odoo-python
+#: code:addons/bookfair_fiscal/models/fiscal_document.py:0
+#, python-format
+msgid ""
+"Freight purchase not found for this CT-e: %(count)s purchase(s) for the "
+"shipments of the carried invoices (%(invoices)s)."
+msgstr ""
+"Compra do frete não encontrada para este CT-e: %(count)s compra(s) nas "
+"remessas das notas transportadas (%(invoices)s)."
+
+#. module: bookfair_fiscal
+#: model:ir.model,name:bookfair_fiscal.model_l10n_br_fiscal_document_import_wizard
+msgid "Import Document Wizard"
+msgstr "Assistente de Importação de Documento"
+
+#. module: bookfair_fiscal
+#: model:ir.model,name:bookfair_fiscal.model_l10n_br_fiscal_document
+msgid "Informações de exportação"
+msgstr "Informações de exportação"
+
+#. module: bookfair_fiscal
+#: model:ir.model.fields,help:bookfair_fiscal.field_account_bank_statement_line__bookfair_freight_purchase_id
+#: model:ir.model.fields,help:bookfair_fiscal.field_account_move__bookfair_freight_purchase_id
+#: model:ir.model.fields,help:bookfair_fiscal.field_account_payment__bookfair_freight_purchase_id
+#: model:ir.model.fields,help:bookfair_fiscal.field_l10n_br_fiscal_document__bookfair_freight_purchase_id
+msgid ""
+"Purchase of the freight (TMS shipment) that carried the invoices listed in "
+"this CT-e."
+msgstr ""
+"Compra do frete (remessa TMS) que transportou as notas listadas neste CT-e."
+
+#. module: bookfair_fiscal
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_bank_statement_line__bookfair_freight_quoted
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_move__bookfair_freight_quoted
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_account_payment__bookfair_freight_quoted
+#: model:ir.model.fields,field_description:bookfair_fiscal.field_l10n_br_fiscal_document__bookfair_freight_quoted
+msgid "Quoted Freight"
+msgstr "Frete Cotado"
