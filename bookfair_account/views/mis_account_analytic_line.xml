@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="mis_account_analytic_line_view_search" model="ir.ui.view">
+        <field name="name">mis.account.analytic.line.search - bookfair_account</field>
+        <field name="model">mis.account.analytic.line</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="analytic_account_id" string="School / Analytic Account" />
+                <field name="plan_id" string="School Group / Plan" />
+                <field name="account_id" />
+                <field name="partner_id" />
+                <filter
+                    name="filter_school_group"
+                    string="Schools"
+                    domain="[('is_school_group', '=', True)]"
+                />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="group_by_plan"
+                        string="School Group / Plan"
+                        context="{'group_by': 'plan_id'}"
+                    />
+                    <filter
+                        name="group_by_analytic_account"
+                        string="School / Analytic Account"
+                        context="{'group_by': 'analytic_account_id'}"
+                    />
+                    <filter
+                        name="group_by_account"
+                        string="Account"
+                        context="{'group_by': 'account_id'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="mis_account_analytic_line_view_tree" model="ir.ui.view">
+        <field name="name">mis.account.analytic.line.tree - bookfair_account</field>
+        <field name="model">mis.account.analytic.line</field>
+        <field
+            name="inherit_id"
+            ref="mis_builder_analytic.mis_account_analytic_line_view_tree"
+        />
+        <field name="arch" type="xml">
+            <field name="analytic_account_id" position="after">
+                <field name="plan_id" optional="show" />
+                <field name="partner_id" optional="hide" />
+            </field>
+        </field>
+    </record>
+</odoo>

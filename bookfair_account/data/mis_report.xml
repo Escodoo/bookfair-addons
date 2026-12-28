@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record id="mis_report_style_school_total" model="mis.report.style">
+        <field name="name">Bookfair - Total</field>
+        <field name="font_weight_inherit" eval="False" />
+        <field name="font_weight">bold</field>
+    </record>
+
+    <!--
+      DRE por Colégio: lê os itens analíticos (respeita o percentual do rateio)
+      e separa receita, repasse, taxa de cartão por forma de pagamento, frete,
+      embalagem e custo operacional de cada colégio. Convenção de sinal: toda
+      linha aparece positiva quando é o que o rótulo diz; os subtotais fazem a
+      conta com o sinal explícito.
+    -->
+    <record id="school_income_statement" model="mis.report">
+        <field name="name">DRE por Colégio</field>
+        <field name="description">Resultado por colégio e por grupo escolar</field>
+        <field
+            name="move_lines_source"
+            ref="mis_builder_analytic.model_mis_account_analytic_line"
+        />
+    </record>
+
+    <record id="school_income_statement_sales" model="mis.report.kpi">
+        <field name="sequence">10</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">sales</field>
+        <field name="description">Venda de livros</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >-balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_sales').id)]</field>
+        <field name="auto_expand_accounts" eval="True" />
+    </record>
+    <record id="school_income_statement_contract_fee" model="mis.report.kpi">
+        <field name="sequence">20</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">contract_fee</field>
+        <field name="description">Taxa do contrato</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >-balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_contract_fee').id)]</field>
+        <field name="auto_expand_accounts" eval="True" />
+    </record>
+    <record id="school_income_statement_deduction" model="mis.report.kpi">
+        <field name="sequence">30</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">deduction</field>
+        <field name="description">(-) Deduções e devoluções</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_deduction').id)]</field>
+        <field name="auto_expand_accounts" eval="True" />
+    </record>
+    <record id="school_income_statement_net_revenue" model="mis.report.kpi">
+        <field name="sequence">40</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">net_revenue</field>
+        <field name="description">= RECEITA LÍQUIDA</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field name="expression">sales + contract_fee - deduction</field>
+        <field name="style_id" ref="mis_report_style_school_total" />
+    </record>
+    <record id="school_income_statement_cogs" model="mis.report.kpi">
+        <field name="sequence">50</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">cogs</field>
+        <field name="description">(-) Custo dos livros vendidos</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_cogs').id)]</field>
+        <field name="auto_expand_accounts" eval="True" />
+    </record>
+    <record id="school_income_statement_school_share" model="mis.report.kpi">
+        <field name="sequence">60</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">school_share</field>
+        <field name="description">(-) Repasse ao colégio</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_school_share').id)]</field>
+    </record>
+    <record id="school_income_statement_card_cash" model="mis.report.kpi">
+        <field name="sequence">70</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">card_cash</field>
+        <field name="description">(-) Taxa de cartão: à vista</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_card_cash').id)]</field>
+    </record>
+    <record id="school_income_statement_card_6x" model="mis.report.kpi">
+        <field name="sequence">80</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">card_6x</field>
+        <field name="description">(-) Taxa de cartão: 6x</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_card_6x').id)]</field>
+    </record>
+    <record id="school_income_statement_card_7x" model="mis.report.kpi">
+        <field name="sequence">90</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">card_7x</field>
+        <field name="description">(-) Taxa de cartão: 7x</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_card_7x').id)]</field>
+    </record>
+    <record id="school_income_statement_card_12x" model="mis.report.kpi">
+        <field name="sequence">100</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">card_12x</field>
+        <field name="description">(-) Taxa de cartão: 12x</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_card_12x').id)]</field>
+    </record>
+    <record id="school_income_statement_freight" model="mis.report.kpi">
+        <field name="sequence">110</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">freight</field>
+        <field name="description">(-) Frete</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_freight').id)]</field>
+        <field name="auto_expand_accounts" eval="True" />
+    </record>
+    <record id="school_income_statement_packaging" model="mis.report.kpi">
+        <field name="sequence">120</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">packaging</field>
+        <field name="description">(-) Embalagem</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_packaging').id)]</field>
+    </record>
+    <record id="school_income_statement_operating" model="mis.report.kpi">
+        <field name="sequence">130</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">operating</field>
+        <field name="description">(-) Custo operacional por aluno</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >+balp[('tag_ids', '=', ref('bookfair_account.account_tag_school_operating').id)]</field>
+    </record>
+    <record id="school_income_statement_total_cost" model="mis.report.kpi">
+        <field name="sequence">140</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">total_cost</field>
+        <field name="description">= CUSTOS E DESPESAS DO COLÉGIO</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field
+            name="expression"
+        >cogs + school_share + card_cash + card_6x + card_7x + card_12x + freight + packaging + operating</field>
+        <field name="style_id" ref="mis_report_style_school_total" />
+    </record>
+    <record id="school_income_statement_result" model="mis.report.kpi">
+        <field name="sequence">150</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">result</field>
+        <field name="description">= RESULTADO DO COLÉGIO</field>
+        <field name="type">num</field>
+        <field name="compare_method">pct</field>
+        <field name="expression">net_revenue - total_cost</field>
+        <field name="style_id" ref="mis_report_style_school_total" />
+    </record>
+    <record id="school_income_statement_margin" model="mis.report.kpi">
+        <field name="sequence">160</field>
+        <field name="report_id" ref="school_income_statement" />
+        <field name="name">margin</field>
+        <field name="description">Margem sobre a receita líquida</field>
+        <field name="type">pct</field>
+        <field name="compare_method">diff</field>
+        <field name="expression">result / net_revenue</field>
+    </record>
+</odoo>
