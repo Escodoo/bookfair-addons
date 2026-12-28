@@ -12,9 +12,8 @@
     "website": "https://github.com/Escodoo/bookfair-addons",
     "depends": [
         "contract_variable_quantity",
-        "l10n_br_account",
+        "l10n_br_sale",
         "mis_builder_analytic",
-        "sale",
         "stock_account",
     ],
     "data": [
