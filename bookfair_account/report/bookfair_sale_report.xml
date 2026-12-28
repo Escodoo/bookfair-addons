@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="bookfair_sale_report_view_pivot" model="ir.ui.view">
+        <field name="name">bookfair.sale.report.pivot</field>
+        <field name="model">bookfair.sale.report</field>
+        <field name="arch" type="xml">
+            <pivot string="Sales by Order and Item" disable_linking="1" sample="1">
+                <field name="school_id" type="row" />
+                <field name="date" interval="month" type="col" />
+                <field name="gross_value" type="measure" />
+                <field name="discount_value" type="measure" />
+                <field name="courtesy_value" type="measure" />
+                <field name="refund_value" type="measure" />
+                <field name="net_value" type="measure" />
+            </pivot>
+        </field>
+    </record>
+
+    <record id="bookfair_sale_report_view_graph" model="ir.ui.view">
+        <field name="name">bookfair.sale.report.graph</field>
+        <field name="model">bookfair.sale.report</field>
+        <field name="arch" type="xml">
+            <graph string="Sales by Order and Item" type="bar" sample="1">
+                <field name="school_id" />
+                <field name="net_value" type="measure" />
+            </graph>
+        </field>
+    </record>
+
+    <record id="bookfair_sale_report_view_tree" model="ir.ui.view">
+        <field name="name">bookfair.sale.report.tree</field>
+        <field name="model">bookfair.sale.report</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="date" />
+                <field name="move_id" />
+                <field name="order_id" optional="show" />
+                <field name="kind" />
+                <field name="partner_id" />
+                <field name="school_id" />
+                <field name="product_id" />
+                <field name="cfop_id" optional="hide" />
+                <field name="is_courtesy" optional="hide" />
+                <field name="quantity" sum="Total" />
+                <field name="gross_value" sum="Total" />
+                <field name="discount_value" sum="Total" />
+                <field name="courtesy_value" sum="Total" optional="show" />
+                <field name="refund_value" sum="Total" optional="show" />
+                <field name="freight_value" sum="Total" optional="show" />
+                <field name="net_value" sum="Total" />
+                <field name="total_value" sum="Total" />
+                <field name="cogs_value" sum="Total" optional="hide" />
+                <field name="margin_value" sum="Total" optional="hide" />
+                <field name="company_id" groups="base.group_multi_company" />
+                <field name="currency_id" invisible="1" />
+            </tree>
+        </field>
+    </record>
+
+    <record id="bookfair_sale_report_view_search" model="ir.ui.view">
+        <field name="name">bookfair.sale.report.search</field>
+        <field name="model">bookfair.sale.report</field>
+        <field name="arch" type="xml">
+            <search string="Sales by Order and Item">
+                <field name="school_id" />
+                <field name="school_group_id" />
+                <field name="order_id" />
+                <field name="move_id" />
+                <field name="partner_id" />
+                <field name="product_id" />
+                <field name="categ_id" />
+                <filter name="sales" string="Sales" domain="[('kind', '=', 'sale')]" />
+                <filter
+                    name="refunds"
+                    string="Returns"
+                    domain="[('kind', '=', 'refund')]"
+                />
+                <filter
+                    name="courtesies"
+                    string="Courtesies"
+                    domain="[('is_courtesy', '=', True)]"
+                />
+                <separator />
+                <filter
+                    name="with_school"
+                    string="With School"
+                    domain="[('is_school_group', '=', True)]"
+                />
+                <filter
+                    name="without_school"
+                    string="Without School"
+                    domain="[('is_school_group', '=', False)]"
+                />
+                <separator />
+                <filter name="date" string="Date" date="date" />
+                <group expand="0" string="Group By">
+                    <filter
+                        name="group_by_school"
+                        string="School"
+                        context="{'group_by': 'school_id'}"
+                    />
+                    <filter
+                        name="group_by_school_group"
+                        string="School Group"
+                        context="{'group_by': 'school_group_id'}"
+                    />
+                    <filter
+                        name="group_by_order"
+                        string="Sale Order"
+                        context="{'group_by': 'order_id'}"
+                    />
+                    <filter
+                        name="group_by_product"
+                        string="Product"
+                        context="{'group_by': 'product_id'}"
+                    />
+                    <filter
+                        name="group_by_categ"
+                        string="Product Category"
+                        context="{'group_by': 'categ_id'}"
+                    />
+                    <filter
+                        name="group_by_kind"
+                        string="Kind"
+                        context="{'group_by': 'kind'}"
+                    />
+                    <filter
+                        name="group_by_date"
+                        string="Month"
+                        context="{'group_by': 'date:month'}"
+                    />
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="bookfair_sale_report_action" model="ir.actions.act_window">
+        <field name="name">Sales by Order and Item</field>
+        <field name="res_model">bookfair.sale.report</field>
+        <field name="view_mode">pivot,graph,tree</field>
+        <field name="search_view_id" ref="bookfair_sale_report_view_search" />
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No posted customer invoice yet</p>
+            <p>
+                Each posted invoice line, split between the schools by its
+                analytic distribution: gross value, discount, courtesy, return,
+                freight, net value, final value and cost of goods sold.
+            </p>
+        </field>
+    </record>
+
+    <menuitem
+        id="bookfair_sale_report_menu_sale"
+        name="Sales by Order and Item"
+        parent="sale.menu_sale_report"
+        action="bookfair_sale_report_action"
+        sequence="20"
+    />
+
+    <menuitem
+        id="bookfair_sale_report_menu_account"
+        name="Sales by Order and Item"
+        parent="account.account_reports_management_menu"
+        action="bookfair_sale_report_action"
+        sequence="61"
+    />
+</odoo>

@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_bookfair_school_income_statement,access_bookfair_school_income_statement,model_bookfair_school_income_statement,account.group_account_invoice,1,1,1,1
+access_bookfair_sale_report_account,bookfair.sale.report account,model_bookfair_sale_report,account.group_account_readonly,1,0,0,0
+access_bookfair_sale_report_sale,bookfair.sale.report sale,model_bookfair_sale_report,sales_team.group_sale_salesman,1,0,0,0
+access_bookfair_school_cost_report_account,bookfair.school.cost.report account,model_bookfair_school_cost_report,account.group_account_readonly,1,0,0,0
+access_bookfair_school_cost_report_stock,bookfair.school.cost.report stock,model_bookfair_school_cost_report,stock.group_stock_user,1,0,0,0
+access_bookfair_school_cycle_readonly,bookfair.school.cycle readonly,model_bookfair_school_cycle,account.group_account_readonly,1,0,0,0
+access_bookfair_school_cycle_manager,bookfair.school.cycle manager,model_bookfair_school_cycle,account.group_account_manager,1,1,1,1
+access_bookfair_school_cycle_card_fee_readonly,bookfair.school.cycle.card.fee readonly,model_bookfair_school_cycle_card_fee,account.group_account_readonly,1,0,0,0
+access_bookfair_school_cycle_card_fee_manager,bookfair.school.cycle.card.fee manager,model_bookfair_school_cycle_card_fee,account.group_account_manager,1,1,1,1

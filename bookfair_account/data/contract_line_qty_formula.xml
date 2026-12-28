@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="formula_school_net_sales" model="contract.line.qty.formula">
+        <field name="name">Share: net sales of the school in the period</field>
+        <field
+            name="code"
+        >result = line._bookfair_share_base(period_first_date, period_last_date)</field>
+    </record>
+</odoo>

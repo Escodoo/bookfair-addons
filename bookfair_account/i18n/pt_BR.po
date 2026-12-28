@@ -1,0 +1,1040 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* bookfair_account
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_cogs
+msgid "(-) Custo dos livros vendidos"
+msgstr "(-) Custo dos livros vendidos"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_operating
+msgid "(-) Custo operacional por aluno"
+msgstr "(-) Custo operacional por aluno"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_deduction
+msgid "(-) Deduções e devoluções"
+msgstr "(-) Deduções e devoluções"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_packaging
+msgid "(-) Embalagem"
+msgstr "(-) Embalagem"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_freight
+msgid "(-) Frete"
+msgstr "(-) Frete"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_school_share
+msgid "(-) Repasse ao colégio"
+msgstr "(-) Repasse ao colégio"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_card_12x
+msgid "(-) Taxa de cartão: 12x"
+msgstr "(-) Taxa de cartão: 12x"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_card_6x
+msgid "(-) Taxa de cartão: 6x"
+msgstr "(-) Taxa de cartão: 6x"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_card_7x
+msgid "(-) Taxa de cartão: 7x"
+msgstr "(-) Taxa de cartão: 7x"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_card_cash
+msgid "(-) Taxa de cartão: à vista"
+msgstr "(-) Taxa de cartão: à vista"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cycle_card_fee__payment_form__12x
+msgid "12 Installments"
+msgstr "12 Parcelas"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cycle_card_fee__payment_form__6x
+msgid "6 Installments"
+msgstr "6 Parcelas"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cycle_card_fee__payment_form__7x
+msgid "7 Installments"
+msgstr "7 Parcelas"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_total_cost
+msgid "= CUSTOS E DESPESAS DO COLÉGIO"
+msgstr "= CUSTOS E DESPESAS DO COLÉGIO"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_net_revenue
+msgid "= RECEITA LÍQUIDA"
+msgstr "= RECEITA LÍQUIDA"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_result
+msgid "= RESULTADO DO COLÉGIO"
+msgstr "= RESULTADO DO COLÉGIO"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.mis_account_analytic_line_view_search
+msgid "Account"
+msgstr "Conta"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_needaction
+msgid "Action Needed"
+msgstr "Ação Necessária"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_income_statement__target_move__all
+msgid "All Entries"
+msgstr "Todos os Lançamentos"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_income_statement__target_move__posted
+msgid "All Posted Entries"
+msgstr "Somente Lançados"
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "Item Analítico"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_mis_account_analytic_line__plan_id
+msgid "Analytic Plan"
+msgstr "Plano Analítico"
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_account_analytic_plan
+msgid "Analytic Plans"
+msgstr "Planos Analíticos"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_attachment_count
+msgid "Attachment Count"
+msgstr "Quantidade de Anexos"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__purchase_avg_cost
+msgid "Average Cost"
+msgstr "Custo Médio"
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_bookfair_school_cost_report
+msgid "Average Cost and Price by School"
+msgstr "Custo e Preço Médio por Colégio"
+
+#. module: bookfair_account
+#: model:ir.actions.act_window,name:bookfair_account.bookfair_school_cost_report_action
+#: model:ir.ui.menu,name:bookfair_account.bookfair_school_cost_report_menu_account
+#: model:ir.ui.menu,name:bookfair_account.bookfair_school_cost_report_menu_stock
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_graph
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_tree
+msgid "Average Cost by School"
+msgstr "Custo Médio por Colégio"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__sale_avg_price
+msgid "Average Sale Price"
+msgstr "Preço Médio de Venda"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cost_report__unit_margin
+msgid "Average sale price minus the average cost of the school."
+msgstr "Preço médio de venda menos o custo médio do colégio."
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_bookfair_sale_report
+msgid "Bookfair Sales by Order and Item"
+msgstr "Vendas por Pedido e Item da Book Fair"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__cfop_id
+msgid "CFOP"
+msgstr "CFOP"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_income_statement_form_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid "Card Fee %s"
+msgstr "Taxa de Cartão %s"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__fee_percent
+msgid "Card Fee (%)"
+msgstr "Taxa do Cartão (%)"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__card_fee_estimate
+msgid "Card Fee Estimate"
+msgstr "Estimativa de Taxa de Cartão"
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_bookfair_school_cycle_card_fee
+msgid "Card Fee of a School Cycle"
+msgstr "Taxa de Cartão do Ciclo do Colégio"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__card_fee_ids
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_form
+msgid "Card Fees"
+msgstr "Taxas de Cartão"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cycle_card_fee__payment_form__cash
+msgid "Cash / One Installment"
+msgstr "À Vista / 1 Parcela"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_income_statement_form_view
+msgid "Columns"
+msgstr "Colunas"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__company_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__company_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__company_id
+msgid "Company"
+msgstr "Empresa"
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_contract_line
+msgid "Contract Line"
+msgstr "Linha do Contrato"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__cogs_value
+msgid "Cost of Goods Sold"
+msgstr "CMV"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+msgid "Courtesies"
+msgstr "Cortesias"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__is_courtesy
+msgid "Courtesy"
+msgstr "Cortesia"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__courtesy_value
+msgid "Courtesy Value"
+msgstr "Valor de Cortesia"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__create_uid
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__create_uid
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__create_uid
+msgid "Created by"
+msgstr "Criado por"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__create_date
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__create_date
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__create_date
+msgid "Created on"
+msgstr "Criado em"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__currency_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__currency_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__currency_id
+msgid "Currency"
+msgstr "Moeda"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__partner_id
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__cycle_id
+msgid "Cycle"
+msgstr "Ciclo"
+
+#. module: bookfair_account
+#: model:mis.report,name:bookfair_account.school_income_statement
+msgid "DRE por Colégio"
+msgstr "DRE por Colégio"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__date
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__date
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Date"
+msgstr "Data"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__date_from
+msgid "Date From"
+msgstr "Data Inicial"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__date_to
+msgid "Date To"
+msgstr "Data Final"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__discount_value
+msgid "Discount Value"
+msgstr "Valor de Desconto"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__display_name
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__display_name
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__display_name
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__display_name
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__display_name
+msgid "Display Name"
+msgstr "Nome exibido"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__distribution
+msgid "Distribution (%)"
+msgstr "Distribuição (%)"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cycle__state__draft
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_search
+msgid "Draft"
+msgstr "Rascunho"
+
+#. module: bookfair_account
+#: model:ir.model.constraint,message:bookfair_account.constraint_bookfair_school_cycle_card_fee_payment_form_uniq
+msgid "Each payment form once per cycle."
+msgstr "Cada forma de pagamento uma vez por ciclo."
+
+#. module: bookfair_account
+#: model_terms:ir.actions.act_window,help:bookfair_account.bookfair_sale_report_action
+msgid ""
+"Each posted invoice line, split between the schools by its\n"
+"                analytic distribution: gross value, discount, courtesy, return,\n"
+"                freight, net value, final value and cost of goods sold."
+msgstr ""
+"Cada linha de fatura lançada, rateada entre os colégios pela\n"
+"                distribuição analítica: valor bruto, desconto, cortesia, devolução,\n"
+"                frete, valor líquido, valor final e CMV."
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__date_to
+msgid "End"
+msgstr "Fim"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_account_analytic_line__bookfair_cycle_id
+msgid "Estimate generated by this school cycle."
+msgstr "Estimativa gerada por este ciclo do colégio."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid "Estimate: %(label)s - %(cycle)s"
+msgstr "Estimativa: %(label)s - %(cycle)s"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cycle__state__estimated
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_search
+msgid "Estimated"
+msgstr "Estimado"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__estimated_margin
+msgid "Estimated Margin"
+msgstr "Margem Estimada"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__analytic_line_ids
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_form
+msgid "Estimates"
+msgstr "Estimativas"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__total_value
+msgid "Final Value"
+msgstr "Valor Final"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Parceiros)"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__freight_value
+msgid "Freight Value"
+msgstr "Valor do Frete"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_form
+msgid "Generate Estimates"
+msgstr "Gerar Estimativas"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__gross_value
+msgid "Gross Value"
+msgstr "Valor Bruto"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_sale_report__courtesy_value
+msgid "Gross value of the items given for free."
+msgstr "Valor bruto dos itens dados como cortesia."
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.mis_account_analytic_line_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_search
+msgid "Group By"
+msgstr "Agrupar por"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__has_message
+msgid "Has Message"
+msgstr "Tem Mensagem"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__id
+msgid "ID"
+msgstr "ID"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Se marcado, novas mensagens precisam da sua atenção."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Se marcado, algumas mensagens têm erro de entrega."
+
+#. module: bookfair_account
+#: model:ir.actions.act_window,name:bookfair_account.bookfair_school_income_statement_action
+#: model:ir.model,name:bookfair_account.model_bookfair_school_income_statement
+#: model:ir.ui.menu,name:bookfair_account.bookfair_school_income_statement_menu
+msgid "Income Statement by School"
+msgstr "DRE por Colégio"
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/wizards/bookfair_school_income_statement.py:0
+#, python-format
+msgid "Income Statement by School: %(date_from)s to %(date_to)s"
+msgstr "DRE por Colégio: %(date_from)s a %(date_to)s"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__move_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__move_id
+msgid "Invoice"
+msgstr "Fatura"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__move_line_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__move_line_id
+msgid "Invoice Line"
+msgstr "Linha da Fatura"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_is_follower
+msgid "Is Follower"
+msgstr "É Seguidor"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__is_school_group
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__is_school_group
+msgid "Is School Group"
+msgstr "É Grupo Escolar"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__kind
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__kind
+msgid "Kind"
+msgstr "Tipo"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement____last_update
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report____last_update
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report____last_update
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle____last_update
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee____last_update
+msgid "Last Modified on"
+msgstr "Última modificação em"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__write_uid
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__write_uid
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__write_uid
+msgid "Last Updated by"
+msgstr "Última atualização por"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__write_date
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__write_date
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__write_date
+msgid "Last Updated on"
+msgstr "Última atualização em"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_income_statement__plan_ids
+msgid "Leave empty to use every school group."
+msgstr "Deixe vazio para usar todos os grupos escolares."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_income_statement__analytic_account_ids
+msgid "Leave empty to use every school of the selected groups."
+msgstr "Deixe vazio para usar todos os colégios dos grupos selecionados."
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_mis_account_analytic_line
+msgid "MIS Account Analytic Line"
+msgstr "Linha Analítica do SIG"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Anexo Principal"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_margin
+msgid "Margem sobre a receita líquida"
+msgstr "Margem sobre a receita líquida"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__margin_value
+msgid "Margin"
+msgstr "Margem"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__margin_percent
+msgid "Margin (%)"
+msgstr "Margem (%)"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_has_error
+msgid "Message Delivery error"
+msgstr "Erro de Entrega de Mensagem"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_ids
+msgid "Messages"
+msgstr "Mensagens"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+msgid "Month"
+msgstr "Mês"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__net_sales
+msgid "Net Sales"
+msgstr "Vendas Líquidas"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__net_value
+msgid "Net Value"
+msgstr "Valor Líquido"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle__net_sales
+msgid "Net sales of the school in the cycle (Sales by Order and Item)."
+msgstr "Vendas líquidas do colégio no ciclo (Vendas por Pedido e Item)."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_sale_report__margin_value
+msgid "Net value minus the cost of goods sold."
+msgstr "Valor líquido menos o CMV."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_sale_report__refund_value
+msgid "Net value of the returned items (customer credit notes)."
+msgstr "Valor líquido dos itens devolvidos (notas de crédito de cliente)."
+
+#. module: bookfair_account
+#: model_terms:ir.actions.act_window,help:bookfair_account.bookfair_sale_report_action
+msgid "No posted customer invoice yet"
+msgstr "Ainda não há fatura de cliente lançada"
+
+#. module: bookfair_account
+#: model_terms:ir.actions.act_window,help:bookfair_account.bookfair_school_cost_report_action
+msgid "No posted invoice by school yet"
+msgstr "Ainda não há fatura lançada por colégio"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de Ações"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de erros"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensagens que exigem ação"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensagens com erro de entrega"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__column_by
+msgid "One Column per"
+msgstr "Uma Coluna por"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_income_statement_form_view
+msgid "Open"
+msgstr "Abrir"
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid "Operating Cost"
+msgstr "Custo Operacional"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__operating_per_student
+msgid "Operating Cost per Student"
+msgstr "Custo Operacional por Aluno"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__operating_estimate
+msgid "Operating Estimate"
+msgstr "Estimativa de Custo Operacional"
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid "Packaging"
+msgstr "Embalagem"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__packaging_estimate
+msgid "Packaging Estimate"
+msgstr "Estimativa de Embalagem"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__packaging_per_student
+msgid "Packaging per Student"
+msgstr "Embalagem por Aluno"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle_card_fee__sales_share
+msgid "Part of the net sales of the school paid in this form."
+msgstr "Parte das vendas líquidas do colégio paga nesta forma."
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_mis_account_analytic_line__partner_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__partner_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Partner"
+msgstr "Parceiro"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__payment_form
+msgid "Payment Form"
+msgstr "Forma de Pagamento"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_income_statement_form_view
+msgid "Period"
+msgstr "Período"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__product_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__product_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Product"
+msgstr "Produto"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__categ_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__categ_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Product Category"
+msgstr "Categoria de Produto"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__product_tmpl_id
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__product_tmpl_id
+msgid "Product Template"
+msgstr "Modelo de Produto"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cost_report__kind__purchase
+msgid "Purchase"
+msgstr "Compra"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__purchase_value
+msgid "Purchase Value"
+msgstr "Valor de Compra"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__purchase_qty
+msgid "Purchased Qty"
+msgstr "Qtd. Comprada"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Purchases"
+msgstr "Compras"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__quantity
+msgid "Quantity"
+msgstr "Quantidade"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_sale_report__gross_value
+msgid "Quantity times the unit price, before discount."
+msgstr "Quantidade vezes o preço unitário, antes do desconto."
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_form
+msgid "Remove Estimates"
+msgstr "Remover Estimativas"
+
+#. module: bookfair_account
+#: model:mis.report,description:bookfair_account.school_income_statement
+msgid "Resultado por colégio e por grupo escolar"
+msgstr "Resultado por colégio e por grupo escolar"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_sale_report__kind__refund
+msgid "Return"
+msgstr "Devolução"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__refund_value
+msgid "Return Value"
+msgstr "Valor de Devolução"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+msgid "Returns"
+msgstr "Devoluções"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_sale_report__kind__sale
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_cost_report__kind__sale
+msgid "Sale"
+msgstr "Venda"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__order_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+msgid "Sale Order"
+msgstr "Pedido de Venda"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__sale_value
+msgid "Sale Value"
+msgstr "Valor de Venda"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cost_report__estimated_margin
+msgid "Sale value minus the sold quantity at the average cost of the school."
+msgstr "Valor de venda menos a quantidade vendida ao custo médio do colégio."
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Sales"
+msgstr "Vendas"
+
+#. module: bookfair_account
+#: model:ir.actions.act_window,name:bookfair_account.bookfair_sale_report_action
+#: model:ir.ui.menu,name:bookfair_account.bookfair_sale_report_menu_account
+#: model:ir.ui.menu,name:bookfair_account.bookfair_sale_report_menu_sale
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_graph
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_pivot
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_tree
+msgid "Sales by Order and Item"
+msgstr "Vendas por Pedido e Item"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__user_id
+msgid "Salesperson"
+msgstr "Vendedor"
+
+#. module: bookfair_account
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_income_statement__column_by__school
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__school_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__school_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__school_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_search
+msgid "School"
+msgstr "Colégio"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.mis_account_analytic_line_view_search
+msgid "School / Analytic Account"
+msgstr "Colégio / Conta Analítica"
+
+#. module: bookfair_account
+#: model:ir.model,name:bookfair_account.model_bookfair_school_cycle
+#: model:ir.model.fields,field_description:bookfair_account.field_account_analytic_line__bookfair_cycle_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_form
+msgid "School Cycle"
+msgstr "Ciclo do Colégio"
+
+#. module: bookfair_account
+#: model:ir.actions.act_window,name:bookfair_account.bookfair_school_cycle_action
+#: model:ir.ui.menu,name:bookfair_account.bookfair_school_cycle_menu
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_tree
+msgid "School Cycles"
+msgstr "Ciclos dos Colégios"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_account_analytic_plan__is_school_group
+#: model:ir.model.fields,field_description:bookfair_account.field_mis_account_analytic_line__is_school_group
+#: model:ir.model.fields.selection,name:bookfair_account.selection__bookfair_school_income_statement__column_by__group
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_sale_report__school_group_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__school_group_id
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "School Group"
+msgstr "Grupo Escolar"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.mis_account_analytic_line_view_search
+msgid "School Group / Plan"
+msgstr "Grupo Escolar / Plano"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__plan_ids
+msgid "School Groups"
+msgstr "Grupos Escolares"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__analytic_account_ids
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_income_statement_form_view
+#: model_terms:ir.ui.view,arch_db:bookfair_account.mis_account_analytic_line_view_search
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_search
+msgid "Schools"
+msgstr "Colégios"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle_card_fee__sales_share
+msgid "Share of Sales (%)"
+msgstr "Participação nas Vendas (%)"
+
+#. module: bookfair_account
+#: model:contract.line.qty.formula,name:bookfair_account.formula_school_net_sales
+msgid "Share: net sales of the school in the period"
+msgstr "Repasse: vendas líquidas do colégio no período"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__sale_qty
+msgid "Sold Qty"
+msgstr "Qtd. Vendida"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__date_from
+msgid "Start"
+msgstr "Início"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__state
+msgid "State"
+msgstr "Situação"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__students
+msgid "Students"
+msgstr "Alunos"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__target_move
+msgid "Target Move"
+msgstr "Lançamentos"
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_contract_fee
+msgid "Taxa do contrato"
+msgstr "Taxa do contrato"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_account_analytic_plan__is_school_group
+msgid ""
+"The analytic accounts of this plan are the schools (units) of a school "
+"group. Used by the income statement by school."
+msgstr ""
+"As contas analíticas deste plano são os colégios (unidades) de um grupo "
+"escolar. Usado pela DRE por colégio."
+
+#. module: bookfair_account
+#: model_terms:ir.actions.act_window,help:bookfair_account.bookfair_school_cost_report_action
+msgid ""
+"The average cost comes from the posted vendor bills and the\n"
+"                average sale price from the posted customer invoices, split by\n"
+"                the analytic distribution of each line between the schools."
+msgstr ""
+"O custo médio vem das faturas de fornecedor lançadas e o\n"
+"                preço médio de venda das faturas de cliente lançadas, rateados\n"
+"                pela distribuição analítica de cada linha entre os colégios."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid "The cycle must end after it starts."
+msgstr "O ciclo precisa terminar depois de começar."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cost_report__partner_id
+msgid "The publisher on purchases, the customer on sales."
+msgstr "A editora nas compras, o cliente nas vendas."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid "The shares of the payment forms add up to more than 100%."
+msgstr "As participações das formas de pagamento somam mais de 100%."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/wizards/bookfair_school_income_statement.py:0
+#, python-format
+msgid "The start date must be before the end date."
+msgstr "A data inicial deve ser anterior à data final."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/models/bookfair_school_cycle.py:0
+#, python-format
+msgid ""
+"There is no account with the tag %(tag)s in %(company)s for the estimate."
+msgstr "Não há conta com o marcador %(tag)s em %(company)s para a estimativa."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/wizards/bookfair_school_income_statement.py:0
+#, python-format
+msgid ""
+"There is no school to show. Mark the analytic plans of the school groups as "
+"School Group."
+msgstr ""
+"Não há colégio para mostrar. Marque os planos analíticos dos grupos "
+"escolares como Grupo Escolar."
+
+#. module: bookfair_account
+#. odoo-python
+#: code:addons/bookfair_account/wizards/bookfair_school_income_statement.py:0
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_tree
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cost_report_view_tree
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_school_cycle_view_form
+#, python-format
+msgid "Total"
+msgstr "Total"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_income_statement__with_total
+msgid "Total Column"
+msgstr "Coluna de Total"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cost_report__unit_margin
+msgid "Unit Margin"
+msgstr "Margem Unitária"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cost_report__margin_percent
+msgid "Unit margin over the average sale price."
+msgstr "Margem unitária sobre o preço médio de venda."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_sale_report__total_value
+msgid "Value of the line on the invoice, with taxes and freight."
+msgstr "Valor da linha na fatura, com impostos e frete."
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_sale_report__net_value
+msgid ""
+"Value of the sale after discounts, negative on returns and zero on "
+"courtesies: the base of the share of the school."
+msgstr ""
+"Valor da venda depois dos descontos, negativo nas devoluções e zero nas "
+"cortesias: a base do repasse ao colégio."
+
+#. module: bookfair_account
+#: model:mis.report.kpi,description:bookfair_account.school_income_statement_sales
+msgid "Venda de livros"
+msgstr "Venda de livros"
+
+#. module: bookfair_account
+#: model:ir.model.fields,field_description:bookfair_account.field_bookfair_school_cycle__website_message_ids
+msgid "Website Messages"
+msgstr "Mensagens do Site"
+
+#. module: bookfair_account
+#: model:ir.model.fields,help:bookfair_account.field_bookfair_school_cycle__website_message_ids
+msgid "Website communication history"
+msgstr "Histórico de comunicação do site"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+msgid "With School"
+msgstr "Com Colégio"
+
+#. module: bookfair_account
+#: model_terms:ir.ui.view,arch_db:bookfair_account.bookfair_sale_report_view_search
+msgid "Without School"
+msgstr "Sem Colégio"

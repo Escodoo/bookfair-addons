@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <!-- As linhas da DRE por Colégio escolhem as contas por estes marcadores,
+         e não pelo código: o plano de contas pode mudar sem mexer no relatório. -->
+    <record id="account_tag_school_sales" model="account.account.tag">
+        <field name="name">DRE Colégio: Venda de livros</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_contract_fee" model="account.account.tag">
+        <field name="name">DRE Colégio: Taxa do contrato</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_deduction" model="account.account.tag">
+        <field name="name">DRE Colégio: Deduções e devoluções</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_cogs" model="account.account.tag">
+        <field name="name">DRE Colégio: Custo dos livros vendidos</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_school_share" model="account.account.tag">
+        <field name="name">DRE Colégio: Repasse ao colégio</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_card_cash" model="account.account.tag">
+        <field name="name">DRE Colégio: Taxa de cartão: à vista</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_card_6x" model="account.account.tag">
+        <field name="name">DRE Colégio: Taxa de cartão: 6x</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_card_7x" model="account.account.tag">
+        <field name="name">DRE Colégio: Taxa de cartão: 7x</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_card_12x" model="account.account.tag">
+        <field name="name">DRE Colégio: Taxa de cartão: 12x</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_freight" model="account.account.tag">
+        <field name="name">DRE Colégio: Frete</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_packaging" model="account.account.tag">
+        <field name="name">DRE Colégio: Embalagem</field>
+        <field name="applicability">accounts</field>
+    </record>
+    <record id="account_tag_school_operating" model="account.account.tag">
+        <field name="name">DRE Colégio: Custo operacional por aluno</field>
+        <field name="applicability">accounts</field>
+    </record>
+</odoo>

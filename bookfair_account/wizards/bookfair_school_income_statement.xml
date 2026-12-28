@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="bookfair_school_income_statement_form_view" model="ir.ui.view">
+        <field name="name">bookfair.school.income.statement.form</field>
+        <field name="model">bookfair.school.income.statement</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <group string="Period">
+                        <field name="date_from" />
+                        <field name="date_to" />
+                        <field name="target_move" />
+                    </group>
+                    <group string="Columns">
+                        <field name="column_by" widget="radio" />
+                        <field name="with_total" />
+                    </group>
+                </group>
+                <group string="Schools">
+                    <field
+                        name="plan_ids"
+                        widget="many2many_tags"
+                        options="{'no_create': True}"
+                    />
+                    <field
+                        name="analytic_account_ids"
+                        widget="many2many_tags"
+                        options="{'no_create': True}"
+                    />
+                </group>
+                <footer>
+                    <button
+                        name="action_open"
+                        type="object"
+                        string="Open"
+                        class="btn-primary"
+                    />
+                    <button special="cancel" string="Cancel" class="btn-secondary" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="bookfair_school_income_statement_action" model="ir.actions.act_window">
+        <field name="name">Income Statement by School</field>
+        <field name="res_model">bookfair.school.income.statement</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+
+    <menuitem
+        id="bookfair_school_income_statement_menu"
+        name="Income Statement by School"
+        parent="mis_builder.mis_report_finance_menu"
+        action="bookfair_school_income_statement_action"
+        sequence="5"
+    />
+</odoo>
