@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 - TODAY, Wesley Oliveira <wesley.oliveira@escodoo.com.br>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="contract_contract_form_view" model="ir.ui.view">
+        <field name="name">contract.contract.form - bookfair_contract_sign</field>
+        <field name="model">contract.contract</field>
+        <field name="inherit_id" ref="contract.contract_contract_form_view" />
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button
+                    name="action_send_for_signature"
+                    type="object"
+                    string="Send for Signature"
+                    class="btn-primary"
+                    attrs="{'invisible': [('sign_state', '=', 'sent')]}"
+                    groups="base.group_user"
+                />
+            </xpath>
+            <div name="button_box" position="inside">
+                <button
+                    name="action_view_sign_requests"
+                    type="object"
+                    class="oe_stat_button"
+                    icon="fa-pencil-square-o"
+                    attrs="{'invisible': [('sign_request_count', '=', 0)]}"
+                >
+                    <field
+                        name="sign_request_count"
+                        widget="statinfo"
+                        string="Signatures"
+                    />
+                </button>
+            </div>
+            <field name="contract_template_id" position="after">
+                <field name="sign_state" />
+                <field
+                    name="sign_date"
+                    attrs="{'invisible': [('sign_state', '!=', 'signed')]}"
+                />
+            </field>
+        </field>
+    </record>
+
+    <record id="contract_contract_search_view" model="ir.ui.view">
+        <field name="name">contract.contract.search - bookfair_contract_sign</field>
+        <field name="model">contract.contract</field>
+        <field name="inherit_id" ref="contract.contract_contract_search_view" />
+        <field name="arch" type="xml">
+            <filter name="not_finished" position="after">
+                <separator />
+                <filter
+                    name="sign_waiting"
+                    string="Waiting for Signature"
+                    domain="[('sign_state', '=', 'sent')]"
+                />
+                <filter
+                    name="sign_signed"
+                    string="Signed"
+                    domain="[('sign_state', '=', 'signed')]"
+                />
+            </filter>
+            <group position="inside">
+                <filter
+                    name="group_by_sign_state"
+                    string="Signature"
+                    context="{'group_by': 'sign_state'}"
+                />
+            </group>
+        </field>
+    </record>
+
+    <record id="contract_contract_tree_view" model="ir.ui.view">
+        <field name="name">contract.contract.tree - bookfair_contract_sign</field>
+        <field name="model">contract.contract</field>
+        <field name="inherit_id" ref="contract.contract_contract_tree_view" />
+        <field name="arch" type="xml">
+            <field name="partner_id" position="after">
+                <field name="sign_state" optional="show" />
+            </field>
+        </field>
+    </record>
+</odoo>

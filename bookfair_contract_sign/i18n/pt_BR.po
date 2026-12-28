@@ -1,0 +1,127 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* bookfair_contract_sign
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-13 06:09+0000\n"
+"PO-Revision-Date: 2026-12-13 06:09+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+#. module: bookfair_contract_sign
+#. odoo-python
+#: code:addons/bookfair_contract_sign/models/contract_contract.py:0
+#, python-format
+msgid "%s already has a request waiting for signature."
+msgstr "%s já tem uma solicitação aguardando assinatura."
+
+#. module: bookfair_contract_sign
+#: model:ir.model,name:bookfair_contract_sign.model_contract_contract
+#: model:ir.model.fields,field_description:bookfair_contract_sign.field_sign_oca_request__contract_id
+msgid "Contract"
+msgstr "Contrato"
+
+#. module: bookfair_contract_sign
+#: model:ir.model,name:bookfair_contract_sign.model_contract_template
+msgid "Contract Template"
+msgstr "Modelo de Contrato"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,help:bookfair_contract_sign.field_contract_template__sign_template_id
+msgid "Document sent for signature by the contracts of this template."
+msgstr "Documento enviado para assinatura pelos contratos deste modelo."
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields.selection,name:bookfair_contract_sign.selection__contract_contract__sign_state__none
+msgid "Not Sent"
+msgstr "Não Enviado"
+
+#. module: bookfair_contract_sign
+#: model_terms:ir.ui.view,arch_db:bookfair_contract_sign.contract_contract_form_view
+msgid "Send for Signature"
+msgstr "Enviar para Assinatura"
+
+#. module: bookfair_contract_sign
+#. odoo-python
+#: code:addons/bookfair_contract_sign/models/contract_contract.py:0
+#, python-format
+msgid "Set the sign template on the contract template of %s."
+msgstr "Defina o modelo de assinatura no modelo de contrato de %s."
+
+#. module: bookfair_contract_sign
+#: model:ir.model,name:bookfair_contract_sign.model_sign_oca_request
+msgid "Sign Request"
+msgstr "Solicitação de Assinatura"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,field_description:bookfair_contract_sign.field_contract_contract__sign_request_count
+msgid "Sign Request Count"
+msgstr "Quantidade de Solicitações de Assinatura"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,field_description:bookfair_contract_sign.field_contract_contract__sign_request_ids
+msgid "Sign Requests"
+msgstr "Solicitações de Assinatura"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,field_description:bookfair_contract_sign.field_contract_template__sign_template_id
+msgid "Sign Template"
+msgstr "Modelo de Assinatura"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,field_description:bookfair_contract_sign.field_contract_contract__sign_state
+#: model_terms:ir.ui.view,arch_db:bookfair_contract_sign.contract_contract_search_view
+msgid "Signature"
+msgstr "Assinatura"
+
+#. module: bookfair_contract_sign
+#: model_terms:ir.ui.view,arch_db:bookfair_contract_sign.contract_contract_form_view
+msgid "Signatures"
+msgstr "Assinaturas"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields.selection,name:bookfair_contract_sign.selection__contract_contract__sign_state__signed
+#: model_terms:ir.ui.view,arch_db:bookfair_contract_sign.contract_contract_search_view
+msgid "Signed"
+msgstr "Assinado"
+
+#. module: bookfair_contract_sign
+#. odoo-python
+#: code:addons/bookfair_contract_sign/models/sign_oca_request.py:0
+#, python-format
+msgid "Signed by everyone: %s"
+msgstr "Assinado por todos: %s"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,field_description:bookfair_contract_sign.field_contract_contract__sign_date
+msgid "Signed on"
+msgstr "Assinado em"
+
+#. module: bookfair_contract_sign
+#. odoo-python
+#: code:addons/bookfair_contract_sign/models/contract_contract.py:0
+#, python-format
+msgid ""
+"The sign template %s has a role without signer for this contract. Check the "
+"partner of the roles."
+msgstr ""
+"O modelo de assinatura %s tem um papel sem signatário para este contrato. Confira o parceiro dos papéis."
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields.selection,name:bookfair_contract_sign.selection__contract_contract__sign_state__sent
+#: model_terms:ir.ui.view,arch_db:bookfair_contract_sign.contract_contract_search_view
+msgid "Waiting for Signature"
+msgstr "Aguardando Assinatura"
+
+#. module: bookfair_contract_sign
+#: model:ir.model.fields,help:bookfair_contract_sign.field_contract_contract__sign_date
+msgid "When the last signer signed the latest request."
+msgstr "Quando o último signatário assinou a solicitação mais recente."
